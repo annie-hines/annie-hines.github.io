@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://annie-hines.github.io/sitemap.xml
